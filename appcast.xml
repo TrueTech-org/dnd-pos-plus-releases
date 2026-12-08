@@ -4,6 +4,14 @@
     <title>D&amp;D POS Plus</title>
     <!-- Newest version first. Items are added by release.sh in the app project. -->
     <item>
+      <title>Version 1.0.2612080 (2612080)</title>
+      <description>• الصنف بكل مقاساته في صف واحد في «منتجاتنا»، وتعديله مرة واحدة يغيّر كل المقاسات
+• درج النقدية يُفتح مع كل بيع أو مرتجع نقدي، وزر لفتحه من شاشة البيع
+• الأجهزة الجديدة تبدأ على الطابعة المدمجة، بصور الأصناف، وأربع بطاقات في الصف، ومقاسات الصنف في بطاقة واحدة</description>
+      <pubDate>Tue, 08 Dec 2026 14:42:42 GMT</pubDate>
+      <enclosure url="https://github.com/TrueTech-org/dnd-pos-plus-releases/releases/download/v1.0.2612080/DnDPlus-1.0.2612080.apk" sparkle:version="1.0.2612080" sparkle:os="android" type="application/vnd.android.package-archive" />
+    </item>
+    <item>
       <title>Version 1.0.0 (1)</title>
       <description>أول إصدار من D&amp;D POS Plus: العمل مع السيرفر أو على هذا الجهاز فقط، الدفع كاش أو كارت أو محفظة، المصروفات، استرجاع فاتورة كاملة | First D&amp;D POS Plus release: server or this-device-only, cash/card/wallet payments, expenses, whole-invoice refunds</description>
       <pubDate>Wed, 02 Dec 2026 15:21:30 GMT</pubDate>
