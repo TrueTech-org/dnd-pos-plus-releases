@@ -4,6 +4,15 @@
     <title>D&amp;D POS Plus</title>
     <!-- Newest version first. Items are added by release.sh in the app project. -->
     <item>
+      <title>Version 1.0.2612081 (2612081)</title>
+      <description>تحسينات وإصلاحات عامة</description>
+      <!-- Details:
+درج النقود مفعّل افتراضيًا: يفتح مع البيع والاسترجاع النقدي؛ أسماء أزرار شاشة البيع بجانب أيقوناتها على جهاز الكاشير؛ حذف المنتجات من شاشة المنتجات، كل مقاس على حدة، ويُحذف المنتج مع آخر مقاس
+      -->
+      <pubDate>Tue, 08 Dec 2026 15:17:46 GMT</pubDate>
+      <enclosure url="https://github.com/TrueTech-org/dnd-pos-plus-releases/releases/download/v1.0.2612081/DnDPlus-1.0.2612081.apk" sparkle:version="1.0.2612081" sparkle:os="android" type="application/vnd.android.package-archive" />
+    </item>
+    <item>
       <title>Version 1.0.2612080 (2612080)</title>
       <description>تحسينات وإصلاحات عامة</description>
       <!-- Details:
