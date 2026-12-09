@@ -4,6 +4,20 @@
     <title>D&amp;D POS Plus</title>
     <!-- Newest version first. Items are added by release.sh in the app project. -->
     <item>
+      <title>Version 1.0.2612091 (2612091)</title>
+      <description>تحسينات وإصلاحات عامة</description>
+      <!-- Details:
+تجربة مجانية 3 أيام ثم التفعيل لمدة محددة أو دائم
+عدد الأيام المتبقية ظاهر في الصفحة الرئيسية
+طلب التفعيل أونلاين من صفحة التفعيل، والتفعيل يتم تلقائيًا عند إرسال المفتاح
+TrueTech تقدر توقف الجهاز عن بُعد
+تغيير تاريخ الجهاز للخلف يوقف التجربة أو التفعيل المؤقت
+صفحة التفعيل بالعربي والإنجليزي، والتواصل عبر الموقع وواتساب
+      -->
+      <pubDate>Wed, 09 Dec 2026 13:06:56 GMT</pubDate>
+      <enclosure url="https://github.com/TrueTech-org/dnd-pos-plus-releases/releases/download/v1.0.2612091/DnDPlus-1.0.2612091.apk" sparkle:version="1.0.2612091" sparkle:os="android" type="application/vnd.android.package-archive" />
+    </item>
+    <item>
       <title>Version 1.0.2612081 (2612081)</title>
       <description>تحسينات وإصلاحات عامة</description>
       <!-- Details:
