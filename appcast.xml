@@ -4,6 +4,15 @@
     <title>D&amp;D POS Plus</title>
     <!-- Newest version first. Items are added by release.sh in the app project. -->
     <item>
+      <title>Version 1.0.2612161 (2612161)</title>
+      <description>تحسينات في الأداء</description>
+      <!-- Details:
+مفتاح التفعيل المكتوب يعمل مرة واحدة للكود الظاهر ويستبدل التفعيل الحالي؛ المفاتيح المرسلة عبر الإنترنت لا تُكتب يدويًا وتعود تلقائيًا بعد إعادة التثبيت؛ الجهاز يرسل الكود الظاهر إلى TrueTech؛ بعد إرسال طلب التفعيل تظهر بطاقة «تم إرسال الطلب» بدل الانتظار، مع «تحقق الآن» وواتساب وتعديل البيانات، ويُحفظ الطلب حتى بدون إنترنت؛ رسائل أوضح للمفاتيح القديمة أو المستخدمة؛ إزالة قائمة المفاتيح الملغاة
+      -->
+      <pubDate>Wed, 16 Dec 2026 15:37:28 GMT</pubDate>
+      <enclosure url="https://github.com/TrueTech-org/dnd-pos-plus-releases/releases/download/v1.0.2612161/DnDPlus-1.0.2612161.apk" sparkle:version="1.0.2612161" sparkle:os="android" type="application/vnd.android.package-archive" />
+    </item>
+    <item>
       <title>Version 1.0.2612092 (2612092)</title>
       <description>تحسينات وإصلاحات عامة</description>
       <!-- Details:
