@@ -4,6 +4,22 @@
     <title>D&amp;D POS Plus</title>
     <!-- Newest version first. Items are added by release.sh in the app project. -->
     <item>
+      <title>Version 1.0.2612221 (2612221)</title>
+      <description>تحسينات وإصلاحات عامة</description>
+      <!-- Details:
+- خاصية العملاء (مدفوعة): بحث بالاسم أو الرقم، إضافة وتعديل، عناوين بالمناطق
+- خاصية التوصيل (مدفوعة): مناطق برسومها، طيارين، طلبات توصيل من شاشة البيع، لوحة الطلبات، تسليم الطيار والتحصيل منه، تقرير التوصيل
+- عميل وملاحظة على طلب التيك أواي (العملاء بدون التوصيل)، وإعادة آخر طلب للعميل
+- الطلبات المفتوحة تُحسب في الوردية التي حُصّلت فيها، مع علامة «من وردية سابقة» في فواتير الوردية
+- الإعدادات مقسمة: الطابعة، التذاكر، شاشة البيع، المحل
+- اختيار ما يُطبع على تذكرة المطبخ وفاتورة العميل مع معاينة
+- تغيير اسم المحل وشعاره من الإعدادات
+- الكيبورد يُغلق عند الضغط خارج الحقل
+      -->
+      <pubDate>Tue, 22 Dec 2026 15:29:36 GMT</pubDate>
+      <enclosure url="https://github.com/TrueTech-org/dnd-pos-plus-releases/releases/download/v1.0.2612221/DnDPlus-1.0.2612221.apk" sparkle:version="1.0.2612221" sparkle:os="android" type="application/vnd.android.package-archive" />
+    </item>
+    <item>
       <title>Version 1.0.2612161 (2612161)</title>
       <description>تحسينات في الأداء</description>
       <!-- Details:
