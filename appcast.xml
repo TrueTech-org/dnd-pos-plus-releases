@@ -4,6 +4,15 @@
     <title>D&amp;D POS Plus</title>
     <!-- Newest version first. Items are added by release.sh in the app project. -->
     <item>
+      <title>Version 1.0.2612232 (2612232)</title>
+      <description>تحسينات وإصلاحات عامة</description>
+      <!-- Details:
+سطر العميل في التيك أواي يظهر ويُطبع باسم «العنوان»، ويمكن تغييره إلى «ملاحظة» من الإعدادات
+      -->
+      <pubDate>Wed, 23 Dec 2026 13:00:50 GMT</pubDate>
+      <enclosure url="https://github.com/TrueTech-org/dnd-pos-plus-releases/releases/download/v1.0.2612232/DnDPlus-1.0.2612232.apk" sparkle:version="1.0.2612232" sparkle:os="android" type="application/vnd.android.package-archive" />
+    </item>
+    <item>
       <title>Version 1.0.2612231 (2612231)</title>
       <description>تحسينات وإصلاحات عامة</description>
       <!-- Details:
