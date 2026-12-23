@@ -4,6 +4,15 @@
     <title>D&amp;D POS Plus</title>
     <!-- Newest version first. Items are added by release.sh in the app project. -->
     <item>
+      <title>Version 1.0.2612231 (2612231)</title>
+      <description>تحسينات وإصلاحات عامة</description>
+      <!-- Details:
+طباعة ملاحظة التيك أواي على فاتورة العميل أيضا، مع إمكانية إيقافها من الإعدادات
+      -->
+      <pubDate>Wed, 23 Dec 2026 12:26:18 GMT</pubDate>
+      <enclosure url="https://github.com/TrueTech-org/dnd-pos-plus-releases/releases/download/v1.0.2612231/DnDPlus-1.0.2612231.apk" sparkle:version="1.0.2612231" sparkle:os="android" type="application/vnd.android.package-archive" />
+    </item>
+    <item>
       <title>Version 1.0.2612221 (2612221)</title>
       <description>تحسينات وإصلاحات عامة</description>
       <!-- Details:
